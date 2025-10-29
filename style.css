@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(rgb(171, 218, 209));
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 80px;
+}
+
+.card {
+    width: 220px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    padding-bottom: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.top {
+    height: 140px;
+    border-radius: 10% 10% 0% 70%;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.red { background: linear-gradient( #d92323, #c30000); }
+.purple { background: linear-gradient(to right, #c600ff, #7500b3); }
+.blue { background: linear-gradient(to right, #003cff, #001f80); }
+.green { background: linear-gradient(to right, #0dbb74, #007a4d); }
+
+h3 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 13px;
+    padding: 0 20px;
+}
+
+.btn {
+    border: none;
+    margin-top: 15px;
+    padding: 8px 30px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+
+.red-btn { background: linear-gradient(to right, #d92323, #c30000); }
+.purple-btn { background: linear-gradient(to right, #c600ff, #7500b3); }
+.blue-btn { background: linear-gradient(to right, #003cff, #001f80); }
+.green-btn { background: linear-gradient(to right, #0dbb74,#007a4d);}
